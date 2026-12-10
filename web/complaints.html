@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KJU Hostel - Maintenance & Complaints</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- Top Header -->
+    <header class="top-header">
+        <div class="header-container">
+            <a href="/" class="brand">
+                <span class="brand-icon">🏨</span>
+                <div class="brand-text">
+                    <h1>KJU HOSTEL</h1>
+                    <p>Hostel Maintenance and Management System</p>
+                </div>
+            </a>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="students.html" class="nav-link">Students</a></li>
+                <li class="nav-item"><a href="rooms.html" class="nav-link">Rooms</a></li>
+                <li class="nav-item"><a href="complaints.html" class="nav-link active">Complaints</a></li>
+                <li class="nav-item"><a href="notices.html" class="nav-link">Notices</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-user-area">
+                <a href="register.jsp" class="nav-link" style="margin-right: 8px;">Register</a>
+                <a href="login.jsp" class="nav-link nav-btn-login">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="page-header">
+            <div class="page-title">
+                <h2>Maintenance & Complaints</h2>
+                <p>Track, resolve, and manage facility repair requests for hostel premises</p>
+            </div>
+            <div>
+                <button type="button" class="btn btn-primary btn-sm" onclick="alert('Complaint registration form will be connected in Phase 2.');">+ Register Complaint</button>
+            </div>
+        </div>
+
+        <!-- Info callout -->
+        <div class="info-box">
+            <span class="info-box-icon">🔧</span>
+            <div class="info-box-content">
+                <h4>Facility Service Desk</h4>
+                <p>Maintenance staff addresses reported issues within 24 hours. Emergency plumbing or electrical faults are handled on priority.</p>
+            </div>
+        </div>
+
+        <!-- Complaints Table -->
+        <div class="table-container">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Ticket ID</th>
+                        <th>Room / Area</th>
+                        <th>Category</th>
+                        <th>Issue Description</th>
+                        <th>Date Reported</th>
+                        <th>Priority</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>#CMP-104</strong></td>
+                        <td>Room 204 (Block A)</td>
+                        <td>Electrical</td>
+                        <td>Ceiling fan regulator not working and sparks when turned</td>
+                        <td>10-Oct-2026</td>
+                        <td><span class="badge badge-danger">High</span></td>
+                        <td><span class="badge badge-warning">Pending</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>#CMP-103</strong></td>
+                        <td>Room 112 (Block B)</td>
+                        <td>Plumbing</td>
+                        <td>Bathroom faucet leakage resulting in low water pressure</td>
+                        <td>09-Oct-2026</td>
+                        <td><span class="badge badge-warning">Medium</span></td>
+                        <td><span class="badge badge-info">In Progress</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>#CMP-102</strong></td>
+                        <td>2nd Floor Corridor</td>
+                        <td>Wi-Fi / Internet</td>
+                        <td>Access point disconnects frequently during evening hours</td>
+                        <td>08-Oct-2026</td>
+                        <td><span class="badge badge-info">Normal</span></td>
+                        <td><span class="badge badge-success">Resolved</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>#CMP-101</strong></td>
+                        <td>Room 105 (Block A)</td>
+                        <td>Carpentry</td>
+                        <td>Study table drawer handle broken and stuck</td>
+                        <td>07-Oct-2026</td>
+                        <td><span class="badge badge-info">Low</span></td>
+                        <td><span class="badge badge-success">Resolved</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>#CMP-100</strong></td>
+                        <td>Mess Dining Hall</td>
+                        <td>Water Cooler</td>
+                        <td>Drinking water cooler cooling unit requires servicing</td>
+                        <td>06-Oct-2026</td>
+                        <td><span class="badge badge-warning">Medium</span></td>
+                        <td><span class="badge badge-success">Resolved</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 KJU Hostel Management System. All rights reserved.</p>
+            <p>KJU Campus, Hostel Administration Office | Contact: hostel-help@kju.edu</p>
+        </div>
+    </footer>
+
+</body>
+</html>

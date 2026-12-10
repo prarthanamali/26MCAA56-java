@@ -1,0 +1,12 @@
+[
+  {
+    "username": "rahul",
+    "email": "rahul@kju.edu",
+    "password": "1234"
+  },
+  {
+    "username": "student01",
+    "email": "student01@kju.edu",
+    "password": "password123"
+  }
+]

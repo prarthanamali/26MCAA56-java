@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KJU Hostel - Login</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- Top Header -->
+    <header class="top-header">
+        <div class="header-container">
+            <a href="/" class="brand">
+                <span class="brand-icon">🏨</span>
+                <div class="brand-text">
+                    <h1>KJU HOSTEL</h1>
+                    <p>Hostel Maintenance and Management System</p>
+                </div>
+            </a>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="/students" class="nav-link">Students</a></li>
+                <li class="nav-item"><a href="/rooms" class="nav-link">Rooms</a></li>
+                <li class="nav-item"><a href="/complaints" class="nav-link">Complaints</a></li>
+                <li class="nav-item"><a href="/notices" class="nav-link">Notices</a></li>
+                <li class="nav-item"><a href="/about" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-user-area">
+                {{NAV_USER_LINK}}
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="login-container">
+            <!-- Navigation Tabs between Login and Register -->
+            <div class="auth-tabs">
+                <a href="/login" class="auth-tab active">Login</a>
+                <a href="/register" class="auth-tab">Register</a>
+            </div>
+
+            <div class="login-header">
+                <div class="login-icon">🔐</div>
+                <h2>Resident Login</h2>
+                <p>Sign in to access your hostel account</p>
+            </div>
+
+            <!-- JavaScript Client-Side Validation Error Box -->
+            <div id="loginErrorBox" class="alert alert-error" style="display: none; margin-bottom: 16px;"></div>
+
+            <!-- Validation / Status Message from Java Backend -->
+            {{MESSAGE_BLOCK}}
+
+            <!-- Login Form (POST to Java server) -->
+            <form action="/login" method="POST" id="loginForm">
+                <div class="form-group">
+                    <label for="username" class="form-label">Username</label>
+                    <input 
+                        type="text" 
+                        id="username" 
+                        name="username" 
+                        class="form-control" 
+                        placeholder="Enter your username"
+                        value="{{USERNAME_VALUE}}"
+                        autocomplete="off"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password" class="form-label">Password</label>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        class="form-control" 
+                        placeholder="Enter your password"
+                        autocomplete="off"
+                    >
+                </div>
+
+                <button type="submit" id="loginBtn" class="login-btn">Login</button>
+            </form>
+
+            <div class="auth-switch">
+                Don't have an account? <a href="/register">Register here</a>
+            </div>
+
+            <div style="margin-top: 24px; text-align: center; font-size: 0.85rem; color: #64748b;">
+                <p>Hostel Resident & Administration Portal</p>
+                <p>For credentials or access issues, contact Warden Office.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 KJU Hostel Management System. All rights reserved.</p>
+            <p>KJU Campus, Hostel Administration Office | Contact: hostel-help@kju.edu</p>
+        </div>
+    </footer>
+
+    <!-- Simple JavaScript Form Validation -->
+    <script src="/js/validation.js"></script>
+
+</body>
+</html>

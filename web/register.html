@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KJU Hostel - Register</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- Top Header -->
+    <header class="top-header">
+        <div class="header-container">
+            <a href="/" class="brand">
+                <span class="brand-icon">🏨</span>
+                <div class="brand-text">
+                    <h1>KJU HOSTEL</h1>
+                    <p>Hostel Maintenance and Management System</p>
+                </div>
+            </a>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li class="nav-item"><a href="/" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="/students" class="nav-link">Students</a></li>
+                <li class="nav-item"><a href="/rooms" class="nav-link">Rooms</a></li>
+                <li class="nav-item"><a href="/complaints" class="nav-link">Complaints</a></li>
+                <li class="nav-item"><a href="/notices" class="nav-link">Notices</a></li>
+                <li class="nav-item"><a href="/about" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-user-area">
+                {{NAV_USER_LINK}}
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="login-container">
+            <!-- Navigation Tabs between Login and Register -->
+            <div class="auth-tabs">
+                <a href="/login" class="auth-tab">Login</a>
+                <a href="/register" class="auth-tab active">Register</a>
+            </div>
+
+            <div class="login-header">
+                <div class="login-icon">📝</div>
+                <h2>Resident Registration</h2>
+                <p>Create an account to access hostel services</p>
+            </div>
+
+            <!-- JavaScript Client-Side Validation Error Box -->
+            <div id="registerErrorBox" class="alert alert-error" style="display: none; margin-bottom: 16px;"></div>
+
+            <!-- Validation / Status Message from Java Backend -->
+            {{MESSAGE_BLOCK}}
+
+            <!-- Registration Form (POST to Java server) -->
+            <form action="/register" method="POST" id="registerForm">
+                <div class="form-group">
+                    <label for="regUsername" class="form-label">Username</label>
+                    <input 
+                        type="text" 
+                        id="regUsername" 
+                        name="username" 
+                        class="form-control" 
+                        placeholder="Enter username"
+                        value="{{USERNAME_VALUE}}"
+                        autocomplete="off"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="regEmail" class="form-label">Email</label>
+                    <input 
+                        type="email" 
+                        id="regEmail" 
+                        name="email" 
+                        class="form-control" 
+                        placeholder="Enter email address (e.g. student@kju.edu)"
+                        value="{{EMAIL_VALUE}}"
+                        autocomplete="off"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="regPassword" class="form-label">Password</label>
+                    <input 
+                        type="password" 
+                        id="regPassword" 
+                        name="password" 
+                        class="form-control" 
+                        placeholder="Enter password (minimum 6 characters)"
+                        autocomplete="off"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="regConfirmPassword" class="form-label">Confirm Password</label>
+                    <input 
+                        type="password" 
+                        id="regConfirmPassword" 
+                        name="confirmPassword" 
+                        class="form-control" 
+                        placeholder="Re-enter your password"
+                        autocomplete="off"
+                    >
+                </div>
+
+                <button type="submit" id="registerBtn" class="login-btn">Register</button>
+            </form>
+
+            <div class="auth-switch">
+                Already have an account? <a href="/login">Login here</a>
+            </div>
+
+            <div style="margin-top: 24px; text-align: center; font-size: 0.85rem; color: #64748b;">
+                <p>Hostel Resident & Administration Portal</p>
+                <p>For credentials or access issues, contact Warden Office.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 KJU Hostel Management System. All rights reserved.</p>
+            <p>KJU Campus, Hostel Administration Office | Contact: hostel-help@kju.edu</p>
+        </div>
+    </footer>
+
+    <!-- Simple JavaScript Form Validation -->
+    <script src="/js/validation.js"></script>
+
+</body>
+</html>

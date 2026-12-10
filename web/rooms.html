@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KJU Hostel - Room Management</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- Top Header -->
+    <header class="top-header">
+        <div class="header-container">
+            <a href="/" class="brand">
+                <span class="brand-icon">🏨</span>
+                <div class="brand-text">
+                    <h1>KJU HOSTEL</h1>
+                    <p>Hostel Maintenance and Management System</p>
+                </div>
+            </a>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="students.html" class="nav-link">Students</a></li>
+                <li class="nav-item"><a href="rooms.html" class="nav-link active">Rooms</a></li>
+                <li class="nav-item"><a href="complaints.html" class="nav-link">Complaints</a></li>
+                <li class="nav-item"><a href="notices.html" class="nav-link">Notices</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-user-area">
+                <a href="register.jsp" class="nav-link" style="margin-right: 8px;">Register</a>
+                <a href="login.jsp" class="nav-link nav-btn-login">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="page-header">
+            <div class="page-title">
+                <h2>Room Management</h2>
+                <p>Hostel room allocation, capacity tracking, and vacancy status</p>
+            </div>
+            <div>
+                <button type="button" class="btn btn-primary btn-sm" onclick="alert('Room allotment functionality will be connected in Phase 2.');">+ Allocate Room</button>
+            </div>
+        </div>
+
+        <!-- Info callout -->
+        <div class="info-box">
+            <span class="info-box-icon">🛏️</span>
+            <div class="info-box-content">
+                <h4>Room Inventory Summary</h4>
+                <p>Block A (Boys Hostel) & Block B (Girls Hostel) - 50 Total Rooms (42 Occupied, 6 Available, 2 Under Maintenance).</p>
+            </div>
+        </div>
+
+        <!-- Rooms Data Table -->
+        <div class="table-container">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Room Number</th>
+                        <th>Block</th>
+                        <th>Floor</th>
+                        <th>Room Type</th>
+                        <th>Total Capacity</th>
+                        <th>Current Occupancy</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Room 101</strong></td>
+                        <td>Block A</td>
+                        <td>Ground Floor</td>
+                        <td>Double Sharing</td>
+                        <td>2</td>
+                        <td>2 / 2</td>
+                        <td><span class="badge badge-danger">Occupied</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Room 102</strong></td>
+                        <td>Block A</td>
+                        <td>Ground Floor</td>
+                        <td>Double Sharing</td>
+                        <td>2</td>
+                        <td>1 / 2</td>
+                        <td><span class="badge badge-success">Available (1 Slot)</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Room 103</strong></td>
+                        <td>Block A</td>
+                        <td>Ground Floor</td>
+                        <td>Triple Sharing</td>
+                        <td>3</td>
+                        <td>3 / 3</td>
+                        <td><span class="badge badge-danger">Occupied</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Room 201</strong></td>
+                        <td>Block B</td>
+                        <td>1st Floor</td>
+                        <td>Double Sharing</td>
+                        <td>2</td>
+                        <td>0 / 2</td>
+                        <td><span class="badge badge-success">Available (Vacant)</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Room 204</strong></td>
+                        <td>Block B</td>
+                        <td>1st Floor</td>
+                        <td>Double Sharing</td>
+                        <td>2</td>
+                        <td>2 / 2</td>
+                        <td><span class="badge badge-danger">Occupied</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Room 205</strong></td>
+                        <td>Block B</td>
+                        <td>1st Floor</td>
+                        <td>Single Room</td>
+                        <td>1</td>
+                        <td>0 / 1</td>
+                        <td><span class="badge badge-warning">Under Maintenance</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 KJU Hostel Management System. All rights reserved.</p>
+            <p>KJU Campus, Hostel Administration Office | Contact: hostel-help@kju.edu</p>
+        </div>
+    </footer>
+
+</body>
+</html>

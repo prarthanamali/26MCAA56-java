@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KJU Hostel - Student Management</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- Top Header -->
+    <header class="top-header">
+        <div class="header-container">
+            <a href="/" class="brand">
+                <span class="brand-icon">🏨</span>
+                <div class="brand-text">
+                    <h1>KJU HOSTEL</h1>
+                    <p>Hostel Maintenance and Management System</p>
+                </div>
+            </a>
+        </div>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="students.html" class="nav-link active">Students</a></li>
+                <li class="nav-item"><a href="rooms.html" class="nav-link">Rooms</a></li>
+                <li class="nav-item"><a href="complaints.html" class="nav-link">Complaints</a></li>
+                <li class="nav-item"><a href="notices.html" class="nav-link">Notices</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-user-area">
+                <a href="register.jsp" class="nav-link" style="margin-right: 8px;">Register</a>
+                <a href="login.jsp" class="nav-link nav-btn-login">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="page-header">
+            <div class="page-title">
+                <h2>Student Management</h2>
+                <p>Hostel resident records, room allotments, and contact details</p>
+            </div>
+            <div>
+                <button type="button" class="btn btn-primary btn-sm" onclick="alert('Student registration module will be connected in Phase 2.');">+ Add New Student</button>
+            </div>
+        </div>
+
+        <!-- Info callout -->
+        <div class="info-box">
+            <span class="info-box-icon">ℹ️</span>
+            <div class="info-box-content">
+                <h4>Resident Directory</h4>
+                <p>Showing current registered hostel students. Total 120 residents enrolled across Block A and Block B.</p>
+            </div>
+        </div>
+
+        <!-- Student Data Table -->
+        <div class="table-container">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Student ID</th>
+                        <th>Student Name</th>
+                        <th>Allotted Room</th>
+                        <th>Program / Branch</th>
+                        <th>Year</th>
+                        <th>Contact Number</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>KJU-STU-001</strong></td>
+                        <td>Aarav Sharma</td>
+                        <td>Room 101 (Block A)</td>
+                        <td>B.Tech Computer Science</td>
+                        <td>3rd Year</td>
+                        <td>+91 98765 43210</td>
+                        <td><span class="badge badge-success">Active Hosteler</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>KJU-STU-002</strong></td>
+                        <td>Sneha Patel</td>
+                        <td>Room 204 (Block B)</td>
+                        <td>B.Tech Information Tech</td>
+                        <td>2nd Year</td>
+                        <td>+91 98123 45678</td>
+                        <td><span class="badge badge-success">Active Hosteler</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>KJU-STU-003</strong></td>
+                        <td>Rohan Verma</td>
+                        <td>Room 105 (Block A)</td>
+                        <td>B.Tech Mechanical Engg</td>
+                        <td>4th Year</td>
+                        <td>+91 97654 32109</td>
+                        <td><span class="badge badge-success">Active Hosteler</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>KJU-STU-004</strong></td>
+                        <td>Ananya Roy</td>
+                        <td>Room 208 (Block B)</td>
+                        <td>BCA</td>
+                        <td>1st Year</td>
+                        <td>+91 99887 76655</td>
+                        <td><span class="badge badge-success">Active Hosteler</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>KJU-STU-005</strong></td>
+                        <td>Mohammed Faiz</td>
+                        <td>Room 112 (Block A)</td>
+                        <td>B.Tech Electrical Engg</td>
+                        <td>3rd Year</td>
+                        <td>+91 96543 21098</td>
+                        <td><span class="badge badge-success">Active Hosteler</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>KJU-STU-006</strong></td>
+                        <td>Kavita Singh</td>
+                        <td>Room 215 (Block B)</td>
+                        <td>MCA</td>
+                        <td>2nd Year</td>
+                        <td>+91 95432 10987</td>
+                        <td><span class="badge badge-success">Active Hosteler</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 KJU Hostel Management System. All rights reserved.</p>
+            <p>KJU Campus, Hostel Administration Office | Contact: hostel-help@kju.edu</p>
+        </div>
+    </footer>
+
+</body>
+</html>
